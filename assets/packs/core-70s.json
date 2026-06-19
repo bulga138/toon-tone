@@ -1,0 +1,17 @@
+{
+  "packId": "core-70s",
+  "name": "70s Saturday Morning",
+  "images": [
+    {
+      "imageId": "scooby_body",
+      "character": "Scooby-Doo",
+      "bodyPart": "body fur",
+      "imageFile": "scooby_body.avif",
+
+      "targetColorLAB": { "l": 70.0, "a": 10.0, "b": 25.0 },
+      "targetColorHex": "#D4A373",
+      "difficulty": "easy",
+      "hint": "Zoinks!"
+    }
+  ]
+}

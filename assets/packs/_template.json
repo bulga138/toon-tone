@@ -1,0 +1,16 @@
+{
+  "packId": "example-pack",
+  "name": "Example Pack Name",
+  "images": [
+    {
+      "imageId": "character_bodypart",
+      "character": "Character Name",
+      "bodyPart": "body part",
+      "imageFile": "character_bodypart.avif",
+      "targetColorLAB": { "l": 85.3, "a": -5.6, "b": 35.2 },
+      "targetColorHex": "#E8A040",
+      "difficulty": "medium",
+      "hint": "Hint text for the player"
+    }
+  ]
+}

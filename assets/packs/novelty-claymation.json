@@ -1,0 +1,16 @@
+{
+  "packId": "novelty-claymation",
+  "name": "Claymation & Stop-Motion",
+  "images": [
+    {
+      "imageId": "jack_skellington",
+      "character": "Jack Skellington",
+      "bodyPart": "suit",
+      "imageFile": "jack_skellington.avif",
+      "targetColorLAB": { "l": 5.0, "a": 0.0, "b": 0.0 },
+      "targetColorHex": "#1A1A1A",
+      "difficulty": "easy",
+      "hint": "What's this?"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "packId": "core-00s",
+  "name": "00s Y2K & Flash",
+  "images": [
+    {
+      "imageId": "spongebob_body",
+      "character": "SpongeBob SquarePants",
+      "bodyPart": "body",
+      "imageFile": "spongebob_body.avif",
+      "targetColorLAB": { "l": 90.0, "a": -5.0, "b": 60.0 },
+      "targetColorHex": "#F9E547",
+      "difficulty": "easy",
+      "hint": "Who lives in a pineapple under the sea?"
+    }
+  ]
+}

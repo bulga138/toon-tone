@@ -1,0 +1,16 @@
+{
+  "packId": "anime-10s",
+  "name": "10s Modern High-Definition",
+  "images": [
+    {
+      "imageId": "deku_costume",
+      "character": "Izuku Midoriya",
+      "bodyPart": "costume",
+      "imageFile": "deku_costume.avif",
+      "targetColorLAB": { "l": 50.0, "a": -20.0, "b": 20.0 },
+      "targetColorHex": "#2ECC71",
+      "difficulty": "medium",
+      "hint": "Plus Ultra!"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "packId": "core-90s",
+  "name": "90s Creator Renaissance",
+  "images": [
+    {
+      "imageId": "coraje",
+      "character": "coraje",
+      "bodyPart": "entero",
+      "imageFile": "coraje-coraje-entero.avif",
+      "targetColorHex": "#FF92DB",
+      "difficulty": "medium",
+      "hint": ""
+    }
+  ]
+}

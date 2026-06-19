@@ -1,0 +1,15 @@
+{
+  "packId": "anime-90s",
+  "name": "90s Cel-Painted Classics",
+  "images": [
+    {
+      "imageId": "evangelion",
+      "character": "rei",
+      "bodyPart": "hair",
+      "imageFile": "evangelion.avif",
+      "targetColorHex": "#80AAD5",
+      "difficulty": "medium",
+      "hint": ""
+    }
+  ]
+}

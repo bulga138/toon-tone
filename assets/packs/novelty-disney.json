@@ -1,0 +1,16 @@
+{
+  "packId": "novelty-disney",
+  "name": "Disney Afternoon",
+  "images": [
+    {
+      "imageId": "scrooge_coat",
+      "character": "Scrooge McDuck",
+      "bodyPart": "coat",
+      "imageFile": "scrooge_coat.avif",
+      "targetColorLAB": { "l": 50.0, "a": 60.0, "b": 30.0 },
+      "targetColorHex": "#E63946",
+      "difficulty": "easy",
+      "hint": "DuckTales!"
+    }
+  ]
+}

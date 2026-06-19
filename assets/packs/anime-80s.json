@@ -1,0 +1,16 @@
+{
+  "packId": "anime-80s",
+  "name": "80s Cyberpunk & Retro Future",
+  "images": [
+    {
+      "imageId": "goku_gi",
+      "character": "Goku",
+      "bodyPart": "gi top",
+      "imageFile": "goku_gi.avif",
+      "targetColorLAB": { "l": 60.0, "a": 30.0, "b": 50.0 },
+      "targetColorHex": "#FF6B35",
+      "difficulty": "easy",
+      "hint": "Dragon Ball"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "packId": "novelty-superhero",
+  "name": "Superhero Noir",
+  "images": [
+    {
+      "imageId": "batman_suit",
+      "character": "Batman",
+      "bodyPart": "suit",
+      "imageFile": "batman_suit.avif",
+      "targetColorLAB": { "l": 5.0, "a": 0.0, "b": 0.0 },
+      "targetColorHex": "#1A1A1A",
+      "difficulty": "easy",
+      "hint": "I'm vengeance"
+    }
+  ]
+}

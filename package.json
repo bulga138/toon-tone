@@ -1,0 +1,16 @@
+{
+  "name": "toon-tone",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"pnpm --filter @toon-tone/server dev\" \"pnpm --filter @toon-tone/client dev\"",
+    "build": "pnpm --filter @toon-tone/server build && pnpm --filter @toon-tone/client build",
+    "prepare-image": "node scripts/prepare-image.mjs",
+    "analyze-colors": "node scripts/analyze-colors.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "sharp": "^0.35.1",
+    "socket.io-client": "^4.8.3"
+  }
+}

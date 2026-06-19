@@ -1,0 +1,14 @@
+{
+  "name": "@toon-tone/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "nanoid": "^5.1.14",
+    "socket.io": "^4.8.1"
+  }
+}

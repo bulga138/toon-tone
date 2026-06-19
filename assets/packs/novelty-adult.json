@@ -1,0 +1,16 @@
+{
+  "packId": "novelty-adult",
+  "name": "Adult Animation",
+  "images": [
+    {
+      "imageId": "homer_skin",
+      "character": "Homer Simpson",
+      "bodyPart": "skin",
+      "imageFile": "homer_skin.avif",
+      "targetColorLAB": { "l": 90.0, "a": -5.0, "b": 60.0 },
+      "targetColorHex": "#F9E547",
+      "difficulty": "easy",
+      "hint": "D'oh!"
+    }
+  ]
+}

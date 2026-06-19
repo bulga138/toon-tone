@@ -1,0 +1,16 @@
+{
+  "packId": "core-10s",
+  "name": "10s Indie & CalArts",
+  "images": [
+    {
+      "imageId": "finn_hat",
+      "character": "Finn the Human",
+      "bodyPart": "hat",
+      "imageFile": "finn_hat.avif",
+      "targetColorLAB": { "l": 100.0, "a": 0.0, "b": 0.0 },
+      "targetColorHex": "#FFFFFF",
+      "difficulty": "easy",
+      "hint": "Adventure!"
+    }
+  ]
+}

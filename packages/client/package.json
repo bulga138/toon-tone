@@ -1,0 +1,21 @@
+{
+  "name": "@toon-tone/client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev --port 5173",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "sharp": "^0.35.1",
+    "socket.io-client": "^4.8.3"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-node": "^5.2.12",
+    "@sveltejs/kit": "^2.20.8",
+    "svelte": "^5.28.2",
+    "vite": "^6.3.5"
+  }
+}

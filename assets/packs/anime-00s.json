@@ -1,0 +1,16 @@
+{
+  "packId": "anime-00s",
+  "name": "00s Shonen Explosion",
+  "images": [
+    {
+      "imageId": "naruto_jumpsuit",
+      "character": "Naruto Uzumaki",
+      "bodyPart": "jumpsuit",
+      "imageFile": "naruto_jumpsuit.avif",
+      "targetColorLAB": { "l": 60.0, "a": 30.0, "b": 50.0 },
+      "targetColorHex": "#FF6B35",
+      "difficulty": "easy",
+      "hint": "Believe it!"
+    }
+  ]
+}
